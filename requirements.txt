@@ -1,0 +1,5 @@
+faker
+confluent-kafka
+psycopg[binary]
+python-dotenv
+pytest
